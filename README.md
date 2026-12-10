@@ -1,57 +1,89 @@
-# Hi, I'm Roaa Ahmed 👋
+# Hi, I'm Roaa Ahmed
 
 ### Computer Science Student | Cybersecurity Enthusiast
 
-I'm a Computer Science student interested in Cybersecurity and Software Development.
+Interested in Cybersecurity, Network Security, and Security Operations.
 
-I'm currently following the **SOC Analyst Track**, while improving my technical skills through practical labs and programming projects.
+---
 
-###  Technical Skills
+## About
 
-- **Programming:** Python, JavaScript, HTML, TypeScript
-- **Cybersecurity:** SQL Injection Basics, Web Security Fundamentals
-- **Operating Systems:** Linux, Windows
-- **Tools:** Kali Linux, VMware, Git & GitHub
+I'm a Computer Science student with a growing interest in cybersecurity and defensive security.
 
-###  Cybersecurity Learning
+I enjoy learning how systems and networks work, exploring security vulnerabilities, and understanding how to identify and prevent potential threats.
 
-- SOC Analyst Track
-- OverTheWire Bandit Challenges
-- Windows Fundamentals
-- SQL Injection Practical Labs
-- Linux Commands and Permissions
+My learning journey combines academic knowledge with practical experience through technical projects, security labs, and hands-on exercises.
 
-###  Computer Science Interests
+Currently, I'm focusing on building a strong foundation in cybersecurity, Linux, networking, and SOC operations.
 
-- Programming
-- Software Development
-- Problem Solving
-- Computer Networks
-- Cybersecurity
+## Featured Work
 
-###  Current Goals
+### 🔐 Cryptography Toolkit
 
-- Develop my SOC Analyst skills.
-- Improve my programming skills.
-- Build practical cybersecurity projects.
-- Learn more about Security Monitoring and Incident Response.
-- Develop my GitHub portfolio.
+A web-based application that demonstrates encryption and decryption using classical and modern cryptographic algorithms.
 
-  ## My Projects
+**Technologies:** HTML, CSS, JavaScript
 
-### 1. Cryptography Toolkit
-A web-based encryption and decryption toolkit.
+[Source Code](https://github.com/roaaahmed2809-dev/sec) · [Live Demo](https://roaaahmed2809-dev.github.io/sec/)
 
-[View Live Demo](https://roaaahmed2809-dev.github.io/sec/)
+### 🍰 Sweet Store Website
 
-### 2. Sweet Store Website
-A responsive sweets store website.
+A frontend website project focused on building a structured and user-friendly shopping experience.
 
-[View Live Demo](https://roaaahmed2809-dev.github.io/Sweet-Store-Website/)
+**Technologies:** HTML, CSS, Bootstrap
 
-### 3. MediBook
-Full-stack doctor appointment booking platform.
+[Source Code](https://github.com/roaaahmed2809-dev/Sweet-Store-Website) · [Live Demo](https://roaaahmed2809-dev.github.io/Sweet-Store-Website/)
 
-###  Connect with Me
+### 🩺 MediBook – Doctor Appointment System
 
-- LinkedIn: [My LinkedIn](https://www.linkedin.com/)
+A full-stack web application designed to simplify doctor discovery and appointment management.
+
+**Technologies:** React, TypeScript, Node.js, Express.js, MongoDB
+
+[Source Code](https://github.com/roaaahmed2809-dev/MediBook-Doctor-Appointment-System)
+
+## Technical Background
+
+| Area | Skills & Tools |
+|---|---|
+| Programming | Python, JavaScript |
+| Web Technologies | HTML, CSS, Bootstrap |
+| Operating Systems | Linux, Windows |
+| Security | Cryptography, Web Security Fundamentals |
+| Virtualization | VMware |
+| Version Control | Git & GitHub |
+
+## Cybersecurity Practice
+
+I use practical labs and learning platforms to strengthen my understanding of:
+
+- Linux command-line fundamentals
+- Network security concepts
+- Web application vulnerabilities
+- SQL Injection and basic prevention techniques
+- Windows security fundamentals
+- Active Directory concepts
+- Security incident response fundamentals
+
+## Currently Working On
+
+- Developing my cybersecurity and SOC analysis skills.
+- Improving my understanding of networking and system security.
+- Practicing hands-on security challenges.
+- Building projects that combine programming and security.
+
+## Get in Touch
+
+- **GitHub:** [roaaahmed2809-dev](https://github.com/roaaahmed2809-dev)
+- **LinkedIn:** [Roaa Ahmed](https://www.linkedin.com/in/roaa-ahmed-rory/)
+- **Email:** [roaaahmed2809@gmail.com](mailto:roaaahmed2809@gmail.com)
+
+---
+
+*Curious about technology. Focused on learning. Building skills through practice.*
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=roaaahmed2809-dev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=roaaahmed2809-dev\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=roaaahmed2809-dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=roaaahmed2809-dev\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=roaaahmed2809-dev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=roaaahmed2809-dev\&theme=tokyonight\&hide_border=true)" /> \</p>
+
