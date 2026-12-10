@@ -37,6 +37,21 @@ I'm currently following the **SOC Analyst Track**, while improving my technical 
 - Learn more about Security Monitoring and Incident Response.
 - Develop my GitHub portfolio.
 
+  ## My Projects
+
+### 1. Cryptography Toolkit
+A web-based encryption and decryption toolkit.
+
+[View Live Demo](https://roaaahmed2809-dev.github.io/sec/)
+
+### 2. Sweet Store Website
+A responsive sweets store website.
+
+[View Live Demo](https://roaaahmed2809-dev.github.io/Sweet-Store-Website/)
+
+### 3. MediBook
+Full-stack doctor appointment booking platform.
+
 ###  Connect with Me
 
 - LinkedIn: [My LinkedIn](https://www.linkedin.com/)
