@@ -50,8 +50,7 @@ A full-stack application designed to simplify doctor discovery and appointment m
 
 **Technologies:** React · TypeScript · Node.js · Express.js · MongoDB
 
-[Repository](https://github.com/roaaahmed2809-dev/MediBook-Doctor-Appointment-System)
-
+[Repository](https://github.com/roaaahmed2809-dev/medi_book)
 ## 🧰 Technologies & Tools
 
 **Programming Languages**
